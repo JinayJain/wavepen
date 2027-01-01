@@ -13,8 +13,8 @@ importers:
   .:
     dependencies:
       '@dnd-kit/core':
-        specifier: ^6.1.0
-        version: 6.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^6.3.1
+        version: 6.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@tanstack/react-query':
         specifier: ^5.109.0
         version: 5.109.0(@types/react@19.3.4)(react@19.3.1)
@@ -37,23 +37,23 @@ importers:
         specifier: ^19.3.1
         version: 19.3.1(react@19.3.1)
       react-hot-toast:
-        specifier: ^2.4.1
-        version: 2.4.1(csstype@3.2.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^2.6.1
+        version: 2.6.1(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react-icons:
-        specifier: ^5.2.1
-        version: 5.2.1(react@19.3.1)
+        specifier: ^5.7.0
+        version: 5.7.0(react@19.3.1)
       react-use-precision-timer:
-        specifier: ^3.5.5
-        version: 3.5.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^3.5.6
+        version: 3.5.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       reactflow:
         specifier: ^11.11.4
         version: 11.11.4(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       tonal:
-        specifier: ^6.0.1
-        version: 6.0.1
+        specifier: ^6.20.2
+        version: 6.20.2
       tone:
-        specifier: ^15.0.4
-        version: 15.0.4
+        specifier: ^15.1.22
+        version: 15.1.22
       zustand:
         specifier: ^4.5.7
         version: 4.5.7(@types/react@19.3.4)(react@19.3.1)
@@ -62,8 +62,8 @@ importers:
         specifier: 15.5.31
         version: 15.5.31
       '@tailwindcss/forms':
-        specifier: ^0.5.7
-        version: 0.5.7(tailwindcss@3.4.4)
+        specifier: ^0.5.11
+        version: 0.5.11(tailwindcss@3.4.4)
       '@types/node':
         specifier: 20.14.9
         version: 20.14.9
@@ -80,8 +80,8 @@ importers:
         specifier: ^7.13.1
         version: 7.13.1(eslint@8.57.0)(typescript@5.5.2)
       autoprefixer:
-        specifier: ^10.4.19
-        version: 10.4.19(postcss@8.5.35)
+        specifier: ^10.7.1
+        version: 10.7.1(postcss@8.5.35)
       eslint:
         specifier: ^8.57.0
         version: 8.57.0
@@ -89,8 +89,8 @@ importers:
         specifier: ^4.6.2
         version: 4.6.2(eslint@8.57.0)
       eslint-plugin-react-refresh:
-        specifier: ^0.4.7
-        version: 0.4.7(eslint@8.57.0)
+        specifier: ^0.5.8
+        version: 0.5.8(eslint@8.57.0)
       postcss:
         specifier: ^8.5.35
         version: 8.5.35
@@ -107,17 +107,17 @@ packages:
     resolution: {integrity: sha512-UrcABB+4bUrFABwbluTIBErXwvbsU/V7TZWfmbgJfbkwiBuziS9gxdODUyuiecfdGQ85jglMW6juS3+z5TsKLw==}
     engines: {node: '>=10'}
 
-  '@babel/runtime@7.24.7':
-    resolution: {integrity: sha512-UwgBRMjJP+xv857DCngvqXI3Iq6J4v0wXmwc6sapg+zyhbwmQX67LUEFrkK5tbyJ30jGuG3ZvWpBiB9LCy1kWw==}
+  '@babel/runtime@7.29.20':
+    resolution: {integrity: sha512-Q7uQeXR2XfuvErVZpkPQR71QDIuQ7jNCDgERD8JWLWyREcNj3MGHnt8DMstJPlCnwx5SwNcDsg7ZB/5GqcW+LQ==}
     engines: {node: '>=6.9.0'}
 
-  '@dnd-kit/accessibility@3.1.0':
-    resolution: {integrity: sha512-ea7IkhKvlJUv9iSHJOnxinBcoOI3ppGnnL+VDJ75O45Nss6HtZd8IdN8touXPDtASfeI2T2LImb8VOZcL47wjQ==}
+  '@dnd-kit/accessibility@3.1.1':
+    resolution: {integrity: sha512-2P+YgaXF+gRsIihwwY1gCsQSYnu9Zyj2py8kY5fFvUM1qm2WA2u639R6YNVfU4GWr+ZM5mqEsfHZZLoRONbemw==}
     peerDependencies:
       react: '>=16.8.0'
 
-  '@dnd-kit/core@6.1.0':
-    resolution: {integrity: sha512-J3cQBClB4TVxwGo3KEjssGEXNJqGVWx17aRTZ1ob0FliR5IjYgTxl5YJbKTzA6IzrtelotH19v6y7uoIRUZPSg==}
+  '@dnd-kit/core@6.3.1':
+    resolution: {integrity: sha512-xkGBRQQab4RLwgXxoqETICr6S5JlogafbhNsidmrkVv2YRs5MLwpjoF2qpiGjQt8S9AoxtIV603s0GIUpY5eYQ==}
     peerDependencies:
       react: '>=16.8.0'
       react-dom: '>=16.8.0'
@@ -438,10 +438,10 @@ packages:
   '@swc/helpers@0.5.15':
     resolution: {integrity: sha512-JQ5TuMi45Owi4/BIMAJBoSQoOJu12oOk/gADqlcUL9JEdHB8vyjUSsxqeNXnmXHjYKMi2WcYtezGEEhqUI/E2g==}
 
-  '@tailwindcss/forms@0.5.7':
-    resolution: {integrity: sha512-QE7X69iQI+ZXwldE+rzasvbJiyV/ju1FGHH0Qn2W3FKbuYtqp8LKcy6iSw79fVUT5/Vvf+0XgLCeYVG+UV6hOw==}
+  '@tailwindcss/forms@0.5.11':
+    resolution: {integrity: sha512-h9wegbZDPurxG22xZSoWtdzc41/OlNEUQERNqI/0fOwa2aVlWGu7C35E/x6LDyD3lgtztFSSjKZyuVM0hxhbgA==}
     peerDependencies:
-      tailwindcss: '>=3.0.0 || >= 3.0.0-alpha.1'
+      tailwindcss: '>=3.0.0 || >= 3.0.0-alpha.1 || >= 4.0.0-alpha.20 || >= 4.0.0-beta.1'
 
   '@tanstack/query-core@5.109.0':
     resolution: {integrity: sha512-D4HU6uqb2+PQfew0sr2nPJNrN3r10DNohrrlRoqaPXu8UznIt0VlIpfVRAlihfnmt3J0clIc/inD5qja5c2Weg==}
@@ -455,86 +455,98 @@ packages:
       '@types/react':
         optional: true
 
-  '@tonaljs/abc-notation@4.8.3':
-    resolution: {integrity: sha512-ZN+wrlDdiFOLgbGcXiCcCd/ek8P42t7EMgjTA5yVTU8+WwtMSDPmZyNMvfETEVZoWvCOAOW9UVXemP9oFV9OxA==}
+  '@tonaljs/abc-notation@4.9.8':
+    resolution: {integrity: sha512-rzhS1+FmTqkBDHsyHcmvev09A68/U5LQgkM0+z3h9T7g4O4SL5JLX5ojosQARd4CchhN4QLWPn0xAAXu/+acsg==}
 
-  '@tonaljs/array@4.8.3':
-    resolution: {integrity: sha512-TeX5vqk61EhlRAIo70d0hKt3a0FEcROsu9ETtTclXl+qaQ1QtEEs0M+B46IZ+sQo5T3s8vtz5z1yCiK26HPr5A==}
+  '@tonaljs/array@4.8.10':
+    resolution: {integrity: sha512-qTkyQLM0EVQXjSIeCtVw4SHzMaNirZYfnECdaOVXU5wKsJDiWVobncbHYs7i71okNIR8QVTm/sz8p3X/BVECAA==}
 
-  '@tonaljs/chord-detect@4.8.5':
-    resolution: {integrity: sha512-sH4WBP9wk70YcFAcb02vd6C5odRXj+aoIgf6WaHHFmp/8AH5aK+Vr3uLVavw7u/1mf0B4XK5hGdGEUuQynGTrw==}
+  '@tonaljs/chart@1.2.3':
+    resolution: {integrity: sha512-bhbjTcOEhsFwlofYU6Tb5P5oxf1Z1WB84XpJLrdPfeoHvnoeJG4KM/FsQFRAkajiPqCOz/r4U5JxQ8iVoXw/Kg==}
 
-  '@tonaljs/chord-type@5.0.5':
-    resolution: {integrity: sha512-Rne/7YwXgPAQSt8DM6/yb61Hfp8stQR4SrhbePjzB/oVwVIzUL+uxH29uwd/KxDkIEITaHXS3v5ntRcVXCQYnA==}
+  '@tonaljs/chord-detect@4.12.3':
+    resolution: {integrity: sha512-fLD8GkCPG01aQEp+CohFgQ4/GGO5Kc8KaiLXYNmAlfYngORGBZVjfVxKYbIxzkyaRvH1rjqw+eTcdA8wL0yxfg==}
 
-  '@tonaljs/chord@6.0.0':
-    resolution: {integrity: sha512-lWTSynCzPO5rV6CQUoM7b5DqmO0VYq3hEwSwo5d+tEdocYwUvfDbPl1JHq2un9f+5nEnNRkb8AfRsbi9wyVsIg==}
+  '@tonaljs/chord-type@5.5.2':
+    resolution: {integrity: sha512-FnL8a6bxE9VfaX73lawyjVtDVHJMT9O+2+5a1x5sORXiq9z8bUFD5XCQr21hXDTIUxZaz5FGBgUQ73A1oHQW0w==}
 
-  '@tonaljs/collection@4.8.1':
-    resolution: {integrity: sha512-2TaiK9QEjOCkV7jW2B9uo5FPetNoiS9//nNPWXOWjB/E9KGd2SV1THEuxLx1Ew3uXUQpezup5adNljbZtOHbrA==}
+  '@tonaljs/chord@6.9.2':
+    resolution: {integrity: sha512-VUkm560PMhx92+m1/RZOFxFncQB42y7iftCXVlALIp3mS3SoOJl+SdwyjF+6T0LUFbf+hMESz3h7oVKMWxPcww==}
 
-  '@tonaljs/core@5.0.0':
-    resolution: {integrity: sha512-vifjXX+xKidK+q1xGgcfGX79HtIMydXp1NrdGG5VshYHC3TRpVNti4HJDb/6qOjokQp9as/iOCyaAmcWIq0ZUA==}
+  '@tonaljs/collection@4.9.4':
+    resolution: {integrity: sha512-u8bQu7mDqnemtF3OiUfeZ08L0RbB3Fi1IGN60eWyE9JZlPRodrYDfjGdUNARDl7GF+hjQDIbT9sNb3QtqjHkNg==}
 
-  '@tonaljs/duration-value@4.8.1':
-    resolution: {integrity: sha512-/jP8Q+z2h+2+IBeTsyF9KWedqu8Jffhvp17/H6pxUJ7b1U+HNdn5G7KfXbblEqhykYSKTSKK/m+86M7j4RnAgw==}
+  '@tonaljs/core@5.1.2':
+    resolution: {integrity: sha512-nIu+DifJVckAXGjZi3zwTppUMoNio+PdPFDx5bDKdn4tPK6/b3R6NrofU+HHf5vU4Q71dhR1KVg5L4gFbou84A==}
 
-  '@tonaljs/interval@5.0.0':
-    resolution: {integrity: sha512-WXmi0TdijggCzREc2B0RN3ZtgUQhu8E7DXVqL/lVLAZA8zaVfsFAv4k1NdXr7bkmcCM4yzhXeGzBo8L2QJR1SA==}
+  '@tonaljs/duration-value@4.9.3':
+    resolution: {integrity: sha512-EwryT+OsCSaMh/xCvUHXiHrpLDu7Q49G/o2gr17dJ+xLjPdw1iU8HvzeHCiOebdKE5EuC0Pe3lRxk2i9PYOXMQ==}
 
-  '@tonaljs/key@4.9.4':
-    resolution: {integrity: sha512-oq+C8AAmHJdkWs2Txq3ZR5koIeKYSNwQwR3G+Y1Bd+XbXvd/d9d7xJmzxUWY8fnFnvOve8FNShCvoWfnF62HtQ==}
+  '@tonaljs/interval@5.2.1':
+    resolution: {integrity: sha512-pY1/cEQr2wENqjZGyMTgL/xvVUDU78YbalNJjrW4Kh8WgFm6wO/PTrQsYNWV71It82zmvy+cS8yCo8D2bCbErw==}
 
-  '@tonaljs/midi@4.9.3':
-    resolution: {integrity: sha512-sz6XrX6qoYSW3yDpR0K5JhYpsvlzrIJYFfRiOdf4kmnTPAewYyg7f8nLRMl502lBNCt80Bktx4mDHXaL6tWVKw==}
+  '@tonaljs/key@4.15.2':
+    resolution: {integrity: sha512-ssenyBM+7l2dt/S3BzZdxEQqhiAm3p5jxmSY6/m2YjciIX7UF21swig9lTJBqACDSZehtFDcId/Di+fTo1K1jw==}
 
-  '@tonaljs/mode@4.8.4':
-    resolution: {integrity: sha512-6416B8YgWj6hgWgHPsSvizCMoyWg66C/TlviSexQNnYjQHAlp0rAOcLTL3IskVrFNTgNMlNP1vcj+s1kt18LuQ==}
+  '@tonaljs/midi@4.12.0':
+    resolution: {integrity: sha512-c1C5GbfV/tLkmXfyduYXn9uh1kKoRyyUK6/4YLT7i/zEh3m/SE+EVlxvv0DtjQ5w0qr7rV/pFtiz/mAtFNFUjg==}
 
-  '@tonaljs/note@4.10.3':
-    resolution: {integrity: sha512-GvNILH91kkBV9ISAHK75gFkI8Jr0mvKRkO/wU1OhUAapnOrNzFS+EqxusKGc2Lz2MLIbVFRIBqWdyhxIwgpSCg==}
+  '@tonaljs/mode@4.9.12':
+    resolution: {integrity: sha512-dRInuvQPaUfkcfXNLwNhmftXS3rtD1g/W7ZnVRNIVZ6Tfjz4RTCrgjEwkMOWY3qM5hK3XFxHtWfE8zXwtpggvA==}
 
-  '@tonaljs/pcset@4.9.2':
-    resolution: {integrity: sha512-s8enXa/nsFkJkz96VjcFu+fapEr69ENhr3yoHykPsU+0MlZ9aMWXilE97Ek3eHAX9gT55+mElEU7qGWkwdaU9w==}
+  '@tonaljs/note@4.14.3':
+    resolution: {integrity: sha512-7ousDd9G2qXoTrXoFsIQ8RU7cJ0jLwol7CWMK48ZZ2c8XNYGDoFKDwi+S4xlqBxqWjzIpDL9yu3NFzBEbnAK7w==}
 
-  '@tonaljs/pitch-distance@5.0.3':
-    resolution: {integrity: sha512-3sgU93gfNsMX1wAYXraYJyIJMIViXZRE1Fh/OXwbUi6lEX/iLRmFVSz37ObnaRaOz0pVm+uUhvW2iKy8QtOWpw==}
+  '@tonaljs/pattern@1.0.1':
+    resolution: {integrity: sha512-QfDsKIJ5UTMKJAo5olF130BJIJF/VUZv7ncZYzpvxl9uzcFl45mcYAtVBTXXUcR/4vdcAWV6+qGk0ZnzKra93A==}
 
-  '@tonaljs/pitch-interval@6.0.0':
-    resolution: {integrity: sha512-0iaFWbgshYWjfmdxzF8jNmTqsNK2krwn+FqDRZb8vEsfaSNC8Jek0f5wYcE2to+7f0P5jJlJnj8CUGvlfKIT5A==}
+  '@tonaljs/pcset@4.10.9':
+    resolution: {integrity: sha512-OHWyDLmSpn8sqmKkvF72MA7TLjmSmpE7z180LfXI4DLzIPFrTVDmViYBmhDU6BjxLgmUcv55qURXpbWUOu0XJQ==}
 
-  '@tonaljs/pitch-note@6.0.0':
-    resolution: {integrity: sha512-m4Ei7zwSsKwotVfnodA7m1SR7zD5NNIea+V7Mo35EcK32ZJBg+SvxdwgfNNdLO8bkDbVrZIgVYqeP3R3Jq7VFQ==}
+  '@tonaljs/pitch-distance@5.1.4':
+    resolution: {integrity: sha512-C+fHIctqLKJ0UIVF99d6FVCnhGa57ZqGRtVZyQzw9vaLua0D0HnAzb5M6XAaeAITm8VB8Zp8zOPxgV84+YW1Gg==}
 
-  '@tonaljs/pitch@5.0.2':
-    resolution: {integrity: sha512-mxaXJPPe+LIJdjzpZEl8I8Wx3dEvlzkBbsr2Ltwc2dTAdnErAZ5R0TxVq2egF27lMvQN2QPQPWI9iDPPdVUmrg==}
+  '@tonaljs/pitch-interval@6.4.2':
+    resolution: {integrity: sha512-ux24k91YuUKqu8jTeCKQt3VhjRVMzBtPp51IYN/ouRCK2NI2z+/2Ge7NSrZkIAegElPQ5Htt2WMn4QI/Pl2/Ag==}
 
-  '@tonaljs/progression@4.8.4':
-    resolution: {integrity: sha512-cybCQ3szoozZW5v8jydRxdmDCGiZ2sE8qEnqbNz7+RY7WtZCXbK8MAFjPq2M5NGxIwnw94sbM7RV7d6f5W7+nA==}
+  '@tonaljs/pitch-note@6.2.2':
+    resolution: {integrity: sha512-Rx2uvJ0qiHqs/O5o4XvLiLAXljVWgw9N87Rq/cxd6Z1onk63pFQLJd5+reredFMaRWeMOxhvsefNAsMNJurx2g==}
 
-  '@tonaljs/range@4.8.4':
-    resolution: {integrity: sha512-ASB+i34Z5cXnBntaZOlmgZTfiLdKpMjSCL0ohE4ebZBTbTkuZWMKUucMxe2xpNKNBByPKVmeocv/Wpr8GNzU1Q==}
+  '@tonaljs/pitch@5.0.5':
+    resolution: {integrity: sha512-hSjevO+GpSYo9yLRNjooNkPE9csBxRZJFM6512faxf4YWBOoYhJdomvIpzCQmKr6jsvKXrknFn2rURsskwjT4w==}
 
-  '@tonaljs/roman-numeral@4.8.3':
-    resolution: {integrity: sha512-U3LnDSVSngWiHEECPAWCvOlqZC0vt8IL/IoXSKXpt9YfW9NYRUlejoQack1NM9M80P8fCBnJQ7Uz3x8mC1eRow==}
+  '@tonaljs/progression@4.12.3':
+    resolution: {integrity: sha512-bXFI42JrDqAriNNb5VjiVjHowNHnL6BEb+SgUvsp0D0m+5CuiIWfOD5vCdC38rvGhtELF2VsXEEt3B/WPlrtqg==}
 
-  '@tonaljs/scale-type@4.8.5':
-    resolution: {integrity: sha512-3DCo/r3QEalIDG7dSBgRFD90Tm22qXSHuz5pyDUMNZpQuodzxz1BvsXSkC3CMGchX4eoaSjtArfKIrz0oEJUhw==}
+  '@tonaljs/range@4.9.12':
+    resolution: {integrity: sha512-Xpq70Jr0ymjqpRxuTCtiSMGwchP7hSXJVWF9BKrA14VB5X9TxJZPSnOw4VsUS0tpfvhoQBkVW7w/TALqpFswyA==}
 
-  '@tonaljs/scale@4.12.6':
-    resolution: {integrity: sha512-nWDGNfx+rJuF+FFXbvWvtv7vApHpAlLkpke8C7TTM4lEw+fQXdi0cQaNQDS0QmIReeGSThe9CMxRL8+niabFKQ==}
+  '@tonaljs/rhythm-pattern@1.1.2':
+    resolution: {integrity: sha512-8/ti/udRLKijblMGJkp3wQAxuTbj7wKFASovyFodmcWw77P8lGYfBV8S0d06ZOFO+bLRil0c/j6afyIHe8KNVQ==}
 
-  '@tonaljs/time-signature@4.8.1':
-    resolution: {integrity: sha512-P3h2S1M006LpmPkwuAVS/pP02Hns6pSzKP2ghyit4Lszj4ppwNwcyJ1hgT/TVkiwMbUVbNltTKDraonG+2Xe/g==}
+  '@tonaljs/roman-numeral@4.10.4':
+    resolution: {integrity: sha512-xMvbcmkjXjqN1gWHd+j3fg9FMnow/APsfeHXOd0AHpkyxkfN80VTWasXOCdBomBAzLWBEiMLWNLJFIFpPdXmcg==}
 
-  '@tonaljs/voice-leading@5.0.3':
-    resolution: {integrity: sha512-SFG0YPnuTyyW2tb5bKe2+InJGDb7SGGsfjIxIiIm+B3lhCuQKL9ugOUUgD47uUO3ppidGkbbLZhDABKbLmkvWg==}
+  '@tonaljs/scale-type@4.11.0':
+    resolution: {integrity: sha512-3U9w4ehI6KA1fAY2i7MFpUCybNIS2/J8uVc2zQbnIfvpnxa6p5qrGB7CvVKOIJGo5ogiWT5ycJbfnowj8tBR0g==}
 
-  '@tonaljs/voicing-dictionary@5.0.3':
-    resolution: {integrity: sha512-mXg1+9fbMxv/3SZLUss5FIPyAnV5aRognE/suV2FXb3cf+20PjyNGGlRN60w5SBbNZfzj+GPf8DeIwob+RbV8w==}
+  '@tonaljs/scale@4.17.4':
+    resolution: {integrity: sha512-EH5BcHYwQcio4JfLO8L9bu9YCWB3rRHyGqOZc6Ft4MCRtibuiQ5sLG9RhkoPKd+89Vs1GRcMlQMUztMz9Hj8zA==}
 
-  '@tonaljs/voicing@5.0.3':
-    resolution: {integrity: sha512-bPE7A086gYlw/Bbbf+XblBtK5pt9bZ3k1sAABZwdaumi7a+8oifHMouaZl2AP3PEYuMkF/80SXDeyC2MvawMKA==}
+  '@tonaljs/time-signature@4.10.5':
+    resolution: {integrity: sha512-it6DeS35ElnsGKOZl+gB4PfE5+udQkPkvNX77mKs74L2/tUcex867u5GdGW5ud8n2uT47EP7quPcoX8JcKQW8w==}
+
+  '@tonaljs/time@1.1.1':
+    resolution: {integrity: sha512-7h27qtFd10w2ZRVfkWa1zXqACOQtFVRHfjbmkigUr6VjMgNh2ch6mvC1r69eB/v3NNW+1s/SWuMwb8teG1B+WQ==}
+
+  '@tonaljs/voice-leading@5.2.7':
+    resolution: {integrity: sha512-cc3SqBTC3/BzmQOkaazxbE2hRHdLr5aupnACw0mYs87Z7fuj/K/AwcsOkKE+XcfR/tUYPIVZ8svb4UisDBbS2Q==}
+
+  '@tonaljs/voicing-dictionary@5.1.20':
+    resolution: {integrity: sha512-osf/SEeIJoObNyE/Hc8UMnZCAOldBPYxDAb2qzTrZ6jP7plEJr6CoAW97f59GMCgzmS4S4J5GTjW7wejQn0/Nw==}
+
+  '@tonaljs/voicing@5.4.8':
+    resolution: {integrity: sha512-g5sCCzhzQE2Ams/iPLFlcwOdPyvmRoNDgJbdLCO/NZWHGJmPYYUlNmPYJlwb+92o43TXVmL85LbiDdM4ptjTTQ==}
 
   '@types/d3-array@3.2.1':
     resolution: {integrity: sha512-Y2Jn2idRrLzUfAKV2LyRImR+y4oa2AntrgID95SHJxuMUrkNXmanDSed71sRNZysveJVt1hLLemQZIady0FpEg==}
@@ -751,12 +763,12 @@ packages:
     resolution: {integrity: sha512-HGyxoOTYUyCM6stUe6EJgnd4EoewAI7zMdfqO+kGjnlZmBDz/cR5pf8r/cR4Wq60sL/p0IkcjUEEPwS3GFrIyw==}
     engines: {node: '>=8'}
 
-  automation-events@7.0.5:
-    resolution: {integrity: sha512-Ni6vhZg0mKmVlew1kxWAzWL7QY1LYDdoYgp6yF9OHeskDrjyJp2SqoKoPQYeiMYjeIlbSpnxXm/JI55VcmX5Wg==}
+  automation-events@7.1.19:
+    resolution: {integrity: sha512-cD+TLhJTI0q4AI3ktd353lrGZiVa9AchowSDzQzzGjSoYe22js4vlS32VUtWuaulghi1Yq0KYNWKk9wWuGymPA==}
     engines: {node: '>=18.2.0'}
 
-  autoprefixer@10.4.19:
-    resolution: {integrity: sha512-BaENR2+zBZ8xXhM4pUaKUxlVdxZ0EZhjvbopwnXmxRUfqDmwSpC2lAi/QXvx7NRdPCo1WKEcEF6mV64si1z4Ew==}
+  autoprefixer@10.7.1:
+    resolution: {integrity: sha512-31gytPEDUG/d6BMWYKP32EyyLmA0fxcR1sRuLsaOXrxq4qNVFcRLx9SUuWRqqoNzpynlxcyDHvCuOMjnWNJ9mQ==}
     engines: {node: ^10 || ^12 || >=14}
     hasBin: true
     peerDependencies:
@@ -765,8 +777,8 @@ packages:
   balanced-match@1.0.2:
     resolution: {integrity: sha512-3oSeUO0TMV67hN1AmbXsK4yaqU7tjiHlbxRDZOpH0KW9+CeX4bRAaX0Anxt0tx2MrpRpWwQaPwIlISEJhYU5Pw==}
 
-  baseline-browser-mapping@2.11.46:
-    resolution: {integrity: sha512-Jk24mGVzPSBapc3c6BQYCfVl0utM/TSF2m45rv7N751py9N6Xyfu+gDyAXEUxxREstjLmpCgHq4ucYuQaP9BQQ==}
+  baseline-browser-mapping@2.11.47:
+    resolution: {integrity: sha512-DgQO4E9pKdgLSv5X5TutYIdi6tAgKmOPYHSw3QIIrGcJwuLRk6RiPSjiwhX99KLmXpJ8PCwRh4ROJAMedCgIWQ==}
     engines: {node: '>=6.0.0'}
     hasBin: true
 
@@ -784,8 +796,8 @@ packages:
     resolution: {integrity: sha512-yQbXgO/OSZVD2IsiLlro+7Hf6Q18EJrKSEsdoMzKePKXct3gvD8oLcOQdIzGupr5Fj+EDe8gO/lxc1BzfMpxvA==}
     engines: {node: '>=8'}
 
-  browserslist@4.30.0:
-    resolution: {integrity: sha512-t4ozzUM4hG9tl8A7aKwCVFmXBSbKDkYeduivsnuYQ50ZremInN4uYkxAq4AnwqLxOp03cC4cMf3Dl2VkCxOUEQ==}
+  browserslist@4.30.1:
+    resolution: {integrity: sha512-HgwQ8fqZzW2wTpHVOL9I2NB+cCNtwqidQvnFWLsGCCJv/un56bk1Wzh2fHJRsqtPxp7r88VqAW4Ktx7cXbvSKg==}
     engines: {node: ^6 || ^7 || ^8 || ^9 || ^10 || ^11 || ^12 || >=13.7}
     hasBin: true
 
@@ -941,10 +953,10 @@ packages:
     peerDependencies:
       eslint: ^3.0.0 || ^4.0.0 || ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0-0
 
-  eslint-plugin-react-refresh@0.4.7:
-    resolution: {integrity: sha512-yrj+KInFmwuQS2UQcg1SF83ha1tuHC1jMQbRNyuWtlEzzKRDgAl7L4Yp4NlDUZTZNlWvHEzOtJhMi40R7JxcSw==}
+  eslint-plugin-react-refresh@0.5.8:
+    resolution: {integrity: sha512-VYgz1iCC5LxeAd6YRz5ATfg8WKrNb1ulHMpCe4pQpn3CS9DiYpZi5wcag73O8iChLhrl/CmlGMmzA6eXZ2cX4Q==}
     peerDependencies:
-      eslint: '>=7'
+      eslint: ^9 || ^10
 
   eslint-scope@7.2.2:
     resolution: {integrity: sha512-dOt21O7lTMhDM+X9mB4GX+DZrZtCUJPL/wlcTqxyrx5IvO0IYtILdtrQGQp+8n5S0gwSVmOf9NQrjMOgfQZlIg==}
@@ -1023,8 +1035,8 @@ packages:
     resolution: {integrity: sha512-PXUUyLqrR2XCWICfv6ukppP96sdFwWbNEnfEMt7jNsISjMsvaLNinAHNDYyvkyU+SZG2BTSbT5NjG+vZslfGTA==}
     engines: {node: '>=14'}
 
-  fraction.js@4.3.7:
-    resolution: {integrity: sha512-ZsDfxO51wGAXREY55a7la9LScWpwv9RxIrYABrlvOFBlH/ShPnrtsXeuUIfXKKOVicNxQ+o8JTbJvjS4M89yew==}
+  fraction.js@5.3.4:
+    resolution: {integrity: sha512-1X1NTtiJphryn/uLQz3whtY6jK3fTqoE3ohKs0tT+Ujr1W59oopxmoEh7Lu5p6vBaPbgoM0bzveAW4Qi5RyWDQ==}
 
   framer-motion@11.18.2:
     resolution: {integrity: sha512-5F5Och7wrvtLVElIpclDT0CBzMVg3dL22B64aZwHtsIY8RB4mXICLrkajK4G9R+ieSAGcgrLeae2SeUTg2pr6w==}
@@ -1076,8 +1088,8 @@ packages:
     resolution: {integrity: sha512-jhIXaOzy1sb8IyocaruWSn1TjmnBVs8Ayhcy83rmxNJ8q2uWKCAj3CnJY+KpGSXCueAPc0i05kVvVKtP1t9S3g==}
     engines: {node: '>=10'}
 
-  goober@2.1.14:
-    resolution: {integrity: sha512-4UpC0NdGyAFqLNPnhCT2iHpza2q+RAY3GV85a/mRPdzyPQMsj0KmMMuetdIkzWRbJ+Hgau1EZztq8ImmiMGhsg==}
+  goober@2.2.0:
+    resolution: {integrity: sha512-VkDFI+icPVDEqAoKAFmcmmgWC/uSh02shJKwXD+hzC80Z0BehhnLm1KYLo8032l0Of2VyeZMQt5lVIG0xPic0A==}
     peerDependencies:
       csstype: ^3.0.10
 
@@ -1269,10 +1281,6 @@ packages:
     resolution: {integrity: sha512-6eZs5Ls3WtCisHWp9S2GUy8dqkpGi4BVSz3GaqiE6ezub0512ESztXUwUB6C6IKbQkY2Pnb/mD4WYojCRwcwLA==}
     engines: {node: '>=0.10.0'}
 
-  normalize-range@0.1.2:
-    resolution: {integrity: sha512-bdok/XvKII3nUpklnV6P2hxtMNrCboOjAcyBuQnWEhO665FwrSNRxU+AqpsyvO6LgGYPspN+lu5CLtw4jPRKNA==}
-    engines: {node: '>=0.10.0'}
-
   object-assign@4.1.1:
     resolution: {integrity: sha512-rJgTQnkUnH1sFw8yT6VSU3zD3sWmu6sZhIseY8VX+GRu3P6F7Fu+JNDoXfklElbLJSnc3FUQHVe4cU5hj+BcUg==}
     engines: {node: '>=0.10.0'}
@@ -1401,26 +1409,33 @@ packages:
     peerDependencies:
       react: ^19.3.1
 
-  react-hot-toast@2.4.1:
-    resolution: {integrity: sha512-j8z+cQbWIM5LY37pR6uZR6D4LfseplqnuAO4co4u8917hBUvXlEqyP1ZzqVLcqoyUesZZv/ImreoCeHVDpE5pQ==}
+  react-hot-toast@2.6.1:
+    resolution: {integrity: sha512-gjFsf05dxcku0FkyMtFH+XmYFdA2odXfBVknEr/IZ+XpUjwsgvtY2616sOpUynK+l9ykQDRNpaJ1hYfuximUiA==}
     engines: {node: '>=10'}
     peerDependencies:
+      '@types/react': '*'
+      '@types/react-dom': '*'
       react: '>=16'
       react-dom: '>=16'
+    peerDependenciesMeta:
+      '@types/react':
+        optional: true
+      '@types/react-dom':
+        optional: true
 
-  react-icons@5.2.1:
-    resolution: {integrity: sha512-zdbW5GstTzXaVKvGSyTaBalt7HSfuK5ovrzlpyiWHAFXndXTdd/1hdDHI4xBM1Mn7YriT6aqESucFl9kEXzrdw==}
+  react-icons@5.7.0:
+    resolution: {integrity: sha512-LBLy340Rzqy6+/yVhZKT3B/QpP1BZaesGqasf09HPOBzRarcDIFH0WwXlXQfE7q7ipxK4MSiC5DIBWURCny6fw==}
     peerDependencies:
       react: '*'
 
-  react-sub-unsub@2.2.7:
-    resolution: {integrity: sha512-b2o0mIW8G4Yb3aaKxFB9iiCCHxCDGmogy+493oQpEJHjBy/hl6uf+6RhAinqKWRwi1fvO6mGIMVGsf2XYLL38g==}
+  react-sub-unsub@2.2.8:
+    resolution: {integrity: sha512-o3tmiOOZPdQUCmRhkdCHXRFLOHnCwdz/N3QZ1JQ14fQGA2HysKMF0kWu56ERnQUCK7wYVCQzI8pFbnivAYNQ+A==}
     peerDependencies:
       react: ^16.0.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^20.0.0 || ^21.0.0 || ^22.0.0
       react-dom: ^16.0.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^20.0.0 || ^21.0.0 || ^22.0.0
 
-  react-use-precision-timer@3.5.5:
-    resolution: {integrity: sha512-fPf9d1fAb4CCJrJCnErvvB/GFVDm+bzb07WilkiW3hcJUjqS3ep6pCLKUguT76gpPvyOuKp9KSD8z06uM3LzAA==}
+  react-use-precision-timer@3.5.6:
+    resolution: {integrity: sha512-qnd7k7B/QHhTPVTxSQyWQNsyPyKXksyWruQ7XwSoAPhn1KJDADmWebTJ28jCqPAhFiQCm1fCuy9vWNTHcaEEHQ==}
     peerDependencies:
       react: ^16.0.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^20.0.0 || ^21.0.0 || ^22.0.0
       react-dom: ^16.0.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^20.0.0 || ^21.0.0 || ^22.0.0
@@ -1441,9 +1456,6 @@ packages:
   readdirp@3.6.0:
     resolution: {integrity: sha512-hOS089on8RduqdbhvQ5Z37A0ESjsqz6qnRcffsMU3495FuTdqSm+7bhJ29JvIOsBDEEnan5DPu9t3To9VRlMzA==}
     engines: {node: '>=8.10.0'}
-
-  regenerator-runtime@0.14.1:
-    resolution: {integrity: sha512-dYnhHh0nJoMfnkZs6GmmhFknAGRrLznOu5nc9ML+EJxGvrx6H7teuevqVqCuPcPK//3eDrrjQhehXVx9cnkGdw==}
 
   resolve-from@4.0.0:
     resolution: {integrity: sha512-pb/MYmXstAkysRFx8piNI1tGFNQIFA3vkE3Gq4EuA1dF6gHp/+vgZqsCGJapvy8N3Q+4o7FwvquPJcnZ7RYy4g==}
@@ -1507,8 +1519,8 @@ packages:
     resolution: {integrity: sha512-pdUVfIWcK0kCgK831ibqkZDcL7I9zljjOu0TQFnA+fiQ6y1CYqYB7RkTOHHO45FGMg5P/Mvk/+4ToQ7gAYAL5Q==}
     engines: {node: '>=6.0.0'}
 
-  standardized-audio-context@25.3.72:
-    resolution: {integrity: sha512-Dvwu2NuqafQqWxUWoo6G9ze/cvVNlFDpmIOA8XjuItrfR0h/REjgjoYCT3Y7nbkUJKGoz8SqqVzR7JATQV4XeQ==}
+  standardized-audio-context@25.3.77:
+    resolution: {integrity: sha512-Ki9zNz6pKcC5Pi+QPjPyVsD9GwJIJWgryji0XL9cAJXMGyn+dPOf6Qik1AHei0+UNVcc4BOCa0hWLBzlwqsW/A==}
 
   string-width@4.2.3:
     resolution: {integrity: sha512-wKyQRQpjJ0sIp62ErSZdGsjMJWsap5oRNihHhu6G7JVO/9jIB6UyevL+tXuOqrng8j/cxKTWyWUwvSTriiZz/g==}
@@ -1575,11 +1587,11 @@ packages:
     resolution: {integrity: sha512-65P7iz6X5yEr1cwcgvQxbbIw7Uk3gOy5dIdtZ4rDveLqhrdJP+Li/Hx6tyK0NEb+2GCyneCMJiGqrADCSNk8sQ==}
     engines: {node: '>=8.0'}
 
-  tonal@6.0.1:
-    resolution: {integrity: sha512-L0bxiINjnQ03+XqNWppQYYQwDXK/zd+WaschlG7OogtGiFWyp6oPkfgi9G2LJT++CflSM9W3X9qJAGVwHNHVsg==}
+  tonal@6.20.2:
+    resolution: {integrity: sha512-vBzabEsCZlJxOv2dIOYvjRBR+avBcmsLZIZq4VvZctL7CHXRfX6daZ1NQpiibzm1VjjmRVo1XfDyuUq2luyY0A==}
 
-  tone@15.0.4:
-    resolution: {integrity: sha512-Fr2xATgdkNhzwMZhrU0DXpkXQyambq73hjHRrBiC0Wkc6aPYRdmkySE9kRFAW878zgMiD+Lqvn/uNHt/7hbdnQ==}
+  tone@15.1.22:
+    resolution: {integrity: sha512-TCScAGD4sLsama5DjvTUXlLDXSqPealhL64nsdV1hhr6frPWve0DeSo63AKnSJwgfg55fhvxj0iPPRwPN5o0ag==}
 
   ts-api-utils@1.3.0:
     resolution: {integrity: sha512-UQMIo7pb8WRomKR1/+MFVLTroIvDVtMX3K6OUir8ynLyzB8Jeriont2bTAtmNPa1ekAgN7YPDyf6V+ygrdU+eQ==}
@@ -1677,31 +1689,29 @@ snapshots:
 
   '@alloc/quick-lru@5.2.0': {}
 
-  '@babel/runtime@7.24.7':
-    dependencies:
-      regenerator-runtime: 0.14.1
+  '@babel/runtime@7.29.20': {}
 
-  '@dnd-kit/accessibility@3.1.0(react@19.3.1)':
+  '@dnd-kit/accessibility@3.1.1(react@19.3.1)':
     dependencies:
       react: 19.3.1
-      tslib: 2.6.3
+      tslib: 2.9.1
 
-  '@dnd-kit/core@6.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@dnd-kit/core@6.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@dnd-kit/accessibility': 3.1.0(react@19.3.1)
+      '@dnd-kit/accessibility': 3.1.1(react@19.3.1)
       '@dnd-kit/utilities': 3.2.2(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
-      tslib: 2.6.3
+      tslib: 2.9.1
 
   '@dnd-kit/utilities@3.2.2(react@19.3.1)':
     dependencies:
       react: 19.3.1
-      tslib: 2.6.3
+      tslib: 2.9.1
 
   '@emnapi/runtime@1.11.3':
     dependencies:
-      tslib: 2.6.3
+      tslib: 2.9.1
     optional: true
 
   '@eslint-community/eslint-utils@4.4.0(eslint@8.57.0)':
@@ -1999,7 +2009,7 @@ snapshots:
     dependencies:
       tslib: 2.9.1
 
-  '@tailwindcss/forms@0.5.7(tailwindcss@3.4.4)':
+  '@tailwindcss/forms@0.5.11(tailwindcss@3.4.4)':
     dependencies:
       mini-svg-data-uri: 1.4.4
       tailwindcss: 3.4.4
@@ -2013,147 +2023,183 @@ snapshots:
     optionalDependencies:
       '@types/react': 19.3.4
 
-  '@tonaljs/abc-notation@4.8.3':
+  '@tonaljs/abc-notation@4.9.8':
     dependencies:
-      '@tonaljs/pitch-distance': 5.0.3
-      '@tonaljs/pitch-note': 6.0.0
+      '@tonaljs/pitch-distance': 5.1.4
+      '@tonaljs/pitch-note': 6.2.2
 
-  '@tonaljs/array@4.8.3':
+  '@tonaljs/array@4.8.10':
     dependencies:
-      '@tonaljs/pitch-note': 6.0.0
+      '@tonaljs/pitch-note': 6.2.2
 
-  '@tonaljs/chord-detect@4.8.5':
+  '@tonaljs/chart@1.2.3':
     dependencies:
-      '@tonaljs/chord-type': 5.0.5
-      '@tonaljs/core': 5.0.0
-      '@tonaljs/pcset': 4.9.2
+      '@tonaljs/chord': 6.9.2
+      '@tonaljs/time': 1.1.1
 
-  '@tonaljs/chord-type@5.0.5':
+  '@tonaljs/chord-detect@4.12.3':
     dependencies:
-      '@tonaljs/core': 5.0.0
-      '@tonaljs/pcset': 4.9.2
+      '@tonaljs/chord-type': 5.5.2
+      '@tonaljs/pcset': 4.10.9
+      '@tonaljs/pitch-distance': 5.1.4
+      '@tonaljs/pitch-interval': 6.4.2
+      '@tonaljs/pitch-note': 6.2.2
 
-  '@tonaljs/chord@6.0.0':
+  '@tonaljs/chord-type@5.5.2':
     dependencies:
-      '@tonaljs/chord-detect': 4.8.5
-      '@tonaljs/chord-type': 5.0.5
-      '@tonaljs/collection': 4.8.1
-      '@tonaljs/interval': 5.0.0
-      '@tonaljs/pcset': 4.9.2
-      '@tonaljs/pitch-distance': 5.0.3
-      '@tonaljs/pitch-note': 6.0.0
-      '@tonaljs/scale-type': 4.8.5
+      '@tonaljs/pcset': 4.10.9
+      '@tonaljs/pitch-interval': 6.4.2
 
-  '@tonaljs/collection@4.8.1': {}
-
-  '@tonaljs/core@5.0.0':
+  '@tonaljs/chord@6.9.2':
     dependencies:
-      '@tonaljs/pitch': 5.0.2
-      '@tonaljs/pitch-distance': 5.0.3
-      '@tonaljs/pitch-interval': 6.0.0
-      '@tonaljs/pitch-note': 6.0.0
+      '@tonaljs/chord-detect': 4.12.3
+      '@tonaljs/chord-type': 5.5.2
+      '@tonaljs/collection': 4.9.4
+      '@tonaljs/interval': 5.2.1
+      '@tonaljs/pcset': 4.10.9
+      '@tonaljs/pitch-distance': 5.1.4
+      '@tonaljs/pitch-note': 6.2.2
+      '@tonaljs/scale-type': 4.11.0
 
-  '@tonaljs/duration-value@4.8.1': {}
+  '@tonaljs/collection@4.9.4': {}
 
-  '@tonaljs/interval@5.0.0':
+  '@tonaljs/core@5.1.2':
     dependencies:
-      '@tonaljs/pitch': 5.0.2
-      '@tonaljs/pitch-distance': 5.0.3
-      '@tonaljs/pitch-interval': 6.0.0
+      '@tonaljs/pitch': 5.0.5
+      '@tonaljs/pitch-distance': 5.1.4
+      '@tonaljs/pitch-interval': 6.4.2
+      '@tonaljs/pitch-note': 6.2.2
 
-  '@tonaljs/key@4.9.4':
+  '@tonaljs/duration-value@4.9.3': {}
+
+  '@tonaljs/interval@5.2.1':
     dependencies:
-      '@tonaljs/core': 5.0.0
-      '@tonaljs/note': 4.10.3
-      '@tonaljs/roman-numeral': 4.8.3
+      '@tonaljs/pitch': 5.0.5
+      '@tonaljs/pitch-distance': 5.1.4
+      '@tonaljs/pitch-interval': 6.4.2
 
-  '@tonaljs/midi@4.9.3':
+  '@tonaljs/key@4.15.2':
     dependencies:
-      '@tonaljs/core': 5.0.0
+      '@tonaljs/chord': 6.9.2
+      '@tonaljs/note': 4.14.3
+      '@tonaljs/pitch-distance': 5.1.4
+      '@tonaljs/pitch-interval': 6.4.2
+      '@tonaljs/pitch-note': 6.2.2
+      '@tonaljs/progression': 4.12.3
+      '@tonaljs/roman-numeral': 4.10.4
+      '@tonaljs/scale-type': 4.11.0
+      '@tonaljs/time': 1.1.1
 
-  '@tonaljs/mode@4.8.4':
+  '@tonaljs/midi@4.12.0':
     dependencies:
-      '@tonaljs/collection': 4.8.1
-      '@tonaljs/core': 5.0.0
-      '@tonaljs/interval': 5.0.0
-      '@tonaljs/pcset': 4.9.2
-      '@tonaljs/scale-type': 4.8.5
+      '@tonaljs/pitch-note': 6.2.2
 
-  '@tonaljs/note@4.10.3':
+  '@tonaljs/mode@4.9.12':
     dependencies:
-      '@tonaljs/core': 5.0.0
-      '@tonaljs/midi': 4.9.3
+      '@tonaljs/collection': 4.9.4
+      '@tonaljs/interval': 5.2.1
+      '@tonaljs/pcset': 4.10.9
+      '@tonaljs/pitch-distance': 5.1.4
+      '@tonaljs/pitch-note': 6.2.2
+      '@tonaljs/scale-type': 4.11.0
 
-  '@tonaljs/pcset@4.9.2':
+  '@tonaljs/note@4.14.3':
     dependencies:
-      '@tonaljs/collection': 4.8.1
-      '@tonaljs/core': 5.0.0
+      '@tonaljs/midi': 4.12.0
+      '@tonaljs/pitch': 5.0.5
+      '@tonaljs/pitch-distance': 5.1.4
+      '@tonaljs/pitch-interval': 6.4.2
+      '@tonaljs/pitch-note': 6.2.2
 
-  '@tonaljs/pitch-distance@5.0.3':
+  '@tonaljs/pattern@1.0.1': {}
+
+  '@tonaljs/pcset@4.10.9':
     dependencies:
-      '@tonaljs/pitch': 5.0.2
-      '@tonaljs/pitch-interval': 6.0.0
-      '@tonaljs/pitch-note': 6.0.0
+      '@tonaljs/collection': 4.9.4
+      '@tonaljs/pitch': 5.0.5
+      '@tonaljs/pitch-distance': 5.1.4
+      '@tonaljs/pitch-interval': 6.4.2
+      '@tonaljs/pitch-note': 6.2.2
 
-  '@tonaljs/pitch-interval@6.0.0':
+  '@tonaljs/pitch-distance@5.1.4':
     dependencies:
-      '@tonaljs/pitch': 5.0.2
+      '@tonaljs/pitch': 5.0.5
+      '@tonaljs/pitch-interval': 6.4.2
+      '@tonaljs/pitch-note': 6.2.2
 
-  '@tonaljs/pitch-note@6.0.0':
+  '@tonaljs/pitch-interval@6.4.2':
     dependencies:
-      '@tonaljs/pitch': 5.0.2
+      '@tonaljs/pitch': 5.0.5
 
-  '@tonaljs/pitch@5.0.2': {}
-
-  '@tonaljs/progression@4.8.4':
+  '@tonaljs/pitch-note@6.2.2':
     dependencies:
-      '@tonaljs/chord': 6.0.0
-      '@tonaljs/core': 5.0.0
-      '@tonaljs/roman-numeral': 4.8.3
+      '@tonaljs/pitch': 5.0.5
 
-  '@tonaljs/range@4.8.4':
+  '@tonaljs/pitch@5.0.5': {}
+
+  '@tonaljs/progression@4.12.3':
     dependencies:
-      '@tonaljs/collection': 4.8.1
-      '@tonaljs/midi': 4.9.3
+      '@tonaljs/chord': 6.9.2
+      '@tonaljs/chord-type': 5.5.2
+      '@tonaljs/pitch-distance': 5.1.4
+      '@tonaljs/pitch-interval': 6.4.2
+      '@tonaljs/pitch-note': 6.2.2
+      '@tonaljs/roman-numeral': 4.10.4
 
-  '@tonaljs/roman-numeral@4.8.3':
+  '@tonaljs/range@4.9.12':
     dependencies:
-      '@tonaljs/core': 5.0.0
+      '@tonaljs/collection': 4.9.4
+      '@tonaljs/midi': 4.12.0
 
-  '@tonaljs/scale-type@4.8.5':
+  '@tonaljs/rhythm-pattern@1.1.2': {}
+
+  '@tonaljs/roman-numeral@4.10.4':
     dependencies:
-      '@tonaljs/core': 5.0.0
-      '@tonaljs/pcset': 4.9.2
+      '@tonaljs/pitch': 5.0.5
+      '@tonaljs/pitch-interval': 6.4.2
+      '@tonaljs/pitch-note': 6.2.2
 
-  '@tonaljs/scale@4.12.6':
+  '@tonaljs/scale-type@4.11.0':
     dependencies:
-      '@tonaljs/chord-type': 5.0.5
-      '@tonaljs/collection': 4.8.1
-      '@tonaljs/core': 5.0.0
-      '@tonaljs/note': 4.10.3
-      '@tonaljs/pcset': 4.9.2
-      '@tonaljs/scale-type': 4.8.5
+      '@tonaljs/pcset': 4.10.9
 
-  '@tonaljs/time-signature@4.8.1': {}
-
-  '@tonaljs/voice-leading@5.0.3':
+  '@tonaljs/scale@4.17.4':
     dependencies:
-      '@tonaljs/note': 4.10.3
+      '@tonaljs/chord': 6.9.2
+      '@tonaljs/chord-detect': 4.12.3
+      '@tonaljs/chord-type': 5.5.2
+      '@tonaljs/collection': 4.9.4
+      '@tonaljs/note': 4.14.3
+      '@tonaljs/pcset': 4.10.9
+      '@tonaljs/pitch-distance': 5.1.4
+      '@tonaljs/pitch-note': 6.2.2
+      '@tonaljs/scale-type': 4.11.0
 
-  '@tonaljs/voicing-dictionary@5.0.3':
-    dependencies:
-      '@tonaljs/chord': 6.0.0
-      '@tonaljs/note': 4.10.3
-      '@tonaljs/voice-leading': 5.0.3
+  '@tonaljs/time-signature@4.10.5': {}
 
-  '@tonaljs/voicing@5.0.3':
+  '@tonaljs/time@1.1.1':
     dependencies:
-      '@tonaljs/chord': 6.0.0
-      '@tonaljs/interval': 5.0.0
-      '@tonaljs/note': 4.10.3
-      '@tonaljs/range': 4.8.4
-      '@tonaljs/voice-leading': 5.0.3
-      '@tonaljs/voicing-dictionary': 5.0.3
+      '@tonaljs/duration-value': 4.9.3
+      '@tonaljs/time-signature': 4.10.5
+
+  '@tonaljs/voice-leading@5.2.7':
+    dependencies:
+      '@tonaljs/note': 4.14.3
+
+  '@tonaljs/voicing-dictionary@5.1.20':
+    dependencies:
+      '@tonaljs/chord': 6.9.2
+      '@tonaljs/note': 4.14.3
+      '@tonaljs/voice-leading': 5.2.7
+
+  '@tonaljs/voicing@5.4.8':
+    dependencies:
+      '@tonaljs/chord': 6.9.2
+      '@tonaljs/interval': 5.2.1
+      '@tonaljs/note': 4.14.3
+      '@tonaljs/range': 4.9.12
+      '@tonaljs/voice-leading': 5.2.7
+      '@tonaljs/voicing-dictionary': 5.1.20
 
   '@types/d3-array@3.2.1': {}
 
@@ -2405,24 +2451,23 @@ snapshots:
 
   array-union@2.1.0: {}
 
-  automation-events@7.0.5:
+  automation-events@7.1.19:
     dependencies:
-      '@babel/runtime': 7.24.7
-      tslib: 2.6.3
+      '@babel/runtime': 7.29.20
+      tslib: 2.9.1
 
-  autoprefixer@10.4.19(postcss@8.5.35):
+  autoprefixer@10.7.1(postcss@8.5.35):
     dependencies:
-      browserslist: 4.30.0
-      caniuse-lite: 1.0.30001636
-      fraction.js: 4.3.7
-      normalize-range: 0.1.2
-      picocolors: 1.0.1
+      browserslist: 4.30.1
+      caniuse-lite: 1.0.30001835
+      fraction.js: 5.3.4
+      picocolors: 1.1.1
       postcss: 8.5.35
       postcss-value-parser: 4.2.0
 
   balanced-match@1.0.2: {}
 
-  baseline-browser-mapping@2.11.46: {}
+  baseline-browser-mapping@2.11.47: {}
 
   binary-extensions@2.3.0: {}
 
@@ -2439,13 +2484,13 @@ snapshots:
     dependencies:
       fill-range: 7.1.1
 
-  browserslist@4.30.0:
+  browserslist@4.30.1:
     dependencies:
-      baseline-browser-mapping: 2.11.46
+      baseline-browser-mapping: 2.11.47
       caniuse-lite: 1.0.30001835
       electron-to-chromium: 1.5.518
       node-releases: 2.0.72
-      update-browserslist-db: 1.4.1(browserslist@4.30.0)
+      update-browserslist-db: 1.4.1(browserslist@4.30.1)
 
   callsites@3.1.0: {}
 
@@ -2571,7 +2616,7 @@ snapshots:
     dependencies:
       eslint: 8.57.0
 
-  eslint-plugin-react-refresh@0.4.7(eslint@8.57.0):
+  eslint-plugin-react-refresh@0.5.8(eslint@8.57.0):
     dependencies:
       eslint: 8.57.0
 
@@ -2695,7 +2740,7 @@ snapshots:
       cross-spawn: 7.1.2
       signal-exit: 4.1.0
 
-  fraction.js@4.3.7: {}
+  fraction.js@5.3.4: {}
 
   framer-motion@11.18.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
@@ -2752,7 +2797,7 @@ snapshots:
       merge2: 1.4.1
       slash: 3.0.0
 
-  goober@2.1.14(csstype@3.2.4):
+  goober@2.2.0(csstype@3.2.4):
     dependencies:
       csstype: 3.2.4
 
@@ -2910,8 +2955,6 @@ snapshots:
 
   normalize-path@3.0.0: {}
 
-  normalize-range@0.1.2: {}
-
   object-assign@4.1.1: {}
 
   object-hash@3.0.0: {}
@@ -3016,28 +3059,30 @@ snapshots:
       react: 19.3.1
       scheduler: 0.28.0
 
-  react-hot-toast@2.4.1(csstype@3.2.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  react-hot-toast@2.6.1(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
-      goober: 2.1.14(csstype@3.2.4)
+      csstype: 3.2.4
+      goober: 2.2.0(csstype@3.2.4)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
-    transitivePeerDependencies:
-      - csstype
+    optionalDependencies:
+      '@types/react': 19.3.4
+      '@types/react-dom': 19.3.0(@types/react@19.3.4)
 
-  react-icons@5.2.1(react@19.3.1):
+  react-icons@5.7.0(react@19.3.1):
     dependencies:
       react: 19.3.1
 
-  react-sub-unsub@2.2.7(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
-    dependencies:
-      react: 19.3.1
-      react-dom: 19.3.1(react@19.3.1)
-
-  react-use-precision-timer@3.5.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  react-sub-unsub@2.2.8(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
-      react-sub-unsub: 2.2.7(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+
+  react-use-precision-timer@3.5.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+    dependencies:
+      react: 19.3.1
+      react-dom: 19.3.1(react@19.3.1)
+      react-sub-unsub: 2.2.8(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
 
   react@19.3.1: {}
 
@@ -3062,8 +3107,6 @@ snapshots:
   readdirp@3.6.0:
     dependencies:
       picomatch: 2.3.2
-
-  regenerator-runtime@0.14.1: {}
 
   resolve-from@4.0.0: {}
 
@@ -3136,11 +3179,11 @@ snapshots:
 
   source-map-js@1.3.0: {}
 
-  standardized-audio-context@25.3.72:
+  standardized-audio-context@25.3.77:
     dependencies:
-      '@babel/runtime': 7.24.7
-      automation-events: 7.0.5
-      tslib: 2.6.3
+      '@babel/runtime': 7.29.20
+      automation-events: 7.1.19
+      tslib: 2.9.1
 
   string-width@4.2.3:
     dependencies:
@@ -3226,35 +3269,39 @@ snapshots:
     dependencies:
       is-number: 7.0.0
 
-  tonal@6.0.1:
+  tonal@6.20.2:
     dependencies:
-      '@tonaljs/abc-notation': 4.8.3
-      '@tonaljs/array': 4.8.3
-      '@tonaljs/chord': 6.0.0
-      '@tonaljs/chord-type': 5.0.5
-      '@tonaljs/collection': 4.8.1
-      '@tonaljs/core': 5.0.0
-      '@tonaljs/duration-value': 4.8.1
-      '@tonaljs/interval': 5.0.0
-      '@tonaljs/key': 4.9.4
-      '@tonaljs/midi': 4.9.3
-      '@tonaljs/mode': 4.8.4
-      '@tonaljs/note': 4.10.3
-      '@tonaljs/pcset': 4.9.2
-      '@tonaljs/progression': 4.8.4
-      '@tonaljs/range': 4.8.4
-      '@tonaljs/roman-numeral': 4.8.3
-      '@tonaljs/scale': 4.12.6
-      '@tonaljs/scale-type': 4.8.5
-      '@tonaljs/time-signature': 4.8.1
-      '@tonaljs/voice-leading': 5.0.3
-      '@tonaljs/voicing': 5.0.3
-      '@tonaljs/voicing-dictionary': 5.0.3
+      '@tonaljs/abc-notation': 4.9.8
+      '@tonaljs/array': 4.8.10
+      '@tonaljs/chart': 1.2.3
+      '@tonaljs/chord': 6.9.2
+      '@tonaljs/chord-type': 5.5.2
+      '@tonaljs/collection': 4.9.4
+      '@tonaljs/core': 5.1.2
+      '@tonaljs/duration-value': 4.9.3
+      '@tonaljs/interval': 5.2.1
+      '@tonaljs/key': 4.15.2
+      '@tonaljs/midi': 4.12.0
+      '@tonaljs/mode': 4.9.12
+      '@tonaljs/note': 4.14.3
+      '@tonaljs/pattern': 1.0.1
+      '@tonaljs/pcset': 4.10.9
+      '@tonaljs/progression': 4.12.3
+      '@tonaljs/range': 4.9.12
+      '@tonaljs/rhythm-pattern': 1.1.2
+      '@tonaljs/roman-numeral': 4.10.4
+      '@tonaljs/scale': 4.17.4
+      '@tonaljs/scale-type': 4.11.0
+      '@tonaljs/time': 1.1.1
+      '@tonaljs/time-signature': 4.10.5
+      '@tonaljs/voice-leading': 5.2.7
+      '@tonaljs/voicing': 5.4.8
+      '@tonaljs/voicing-dictionary': 5.1.20
 
-  tone@15.0.4:
+  tone@15.1.22:
     dependencies:
-      standardized-audio-context: 25.3.72
-      tslib: 2.6.3
+      standardized-audio-context: 25.3.77
+      tslib: 2.9.1
 
   ts-api-utils@1.3.0(typescript@5.5.2):
     dependencies:
@@ -3276,9 +3323,9 @@ snapshots:
 
   undici-types@5.26.5: {}
 
-  update-browserslist-db@1.4.1(browserslist@4.30.0):
+  update-browserslist-db@1.4.1(browserslist@4.30.1):
     dependencies:
-      browserslist: 4.30.0
+      browserslist: 4.30.1
       escalade: 3.2.0
       picocolors: 1.1.1
 
