@@ -1,3 +1,9 @@
+# Only main builds and pushes images. For PR events the branch is the target branch,
+# so a PR image would be tagged main-* and auto-deployed.
+when:
+  - event: [push, manual]
+    branch: main
+
 steps:
   - name: build-and-push
     image: woodpeckerci/plugin-kaniko

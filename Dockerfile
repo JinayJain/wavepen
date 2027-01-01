@@ -17,10 +17,13 @@ RUN --mount=type=cache,id=pnpm,target=/pnpm/store pnpm install --prod --frozen-l
 
 FROM base
 COPY --from=prod-deps /app/node_modules ./node_modules
-COPY --from=build /app/.next ./.next
+# Next writes its image/ISR cache under .next; everything else stays root-owned.
+COPY --from=build --chown=1000:1000 /app/.next ./.next
 COPY --from=build /app/public ./public
 COPY package.json next.config.js ./
 
 ENV PORT=5000
 EXPOSE 5000
+# Numeric so Kubernetes runAsNonRoot can verify it (the image's "node" user).
+USER 1000:1000
 CMD ["node_modules/.bin/next", "start"]
